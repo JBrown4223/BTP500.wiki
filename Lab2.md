@@ -12,7 +12,7 @@ Did you find it easier to write the recursive fibonacii() function or the iterat
  I think the recursive function was better because it's faster than having to assign and reassign variables
 
 Without performing a full analysis, what do you think the run time of your recursive fibonacci function is?
-   I think the runtime for my function is moderate, maybe 10 milliseconds
+   I think the runtime for my function is high, maybe 100 milliseconds
 
 Explain why. (stated with big-O notation) NOTE: there is no right or wrong here... just give it your best guess.
  Depending on what fib number you call, the function has to call itself that many times. so the bigger the number 
