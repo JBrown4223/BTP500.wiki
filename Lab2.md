@@ -22,15 +22,16 @@ Modify the file lab2timing.cpp to get a timing of running the fibonacci function
 
 Make a table in your lab2 wiki page showing the timing for those results.
 
-        Timer		
-n	time (s) diff
-35	0.0881	  -
-36	0.1538	0.0657
-37	0.2499	0.0961
-38	0.4008	0.1509
-39	0.6322	0.2314
-40	1.0127	0.3805
-41	1.6216	0.6089
+| Timer |          |        |
+|-------|----------|--------|
+| n     | time (s) | diff   |
+| 35    | 0.0881   | -      |
+| 36    | 0.1538   | 0.0657 |
+| 37    | 0.2499   | 0.0961 |
+| 38    | 0.4008   | 0.1509 |
+| 39    | 0.6322   | 0.2314 |
+| 40    | 1.0127   | 0.3805 |
+| 41    | 1.6216   | 0.6089 |
 
 Given the timing, and your original guess, does the run time fit your original hypothesis?
 
